@@ -649,6 +649,78 @@
    "status": "posted",
    "posted_at": "2026-11-28T00:51:18+05:30",
    "posted_on": "2026-11-28"
+  },
+  "64064": {
+   "prid": "64064",
+   "release_date": "2026-11-30",
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on November 30, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64064",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR15867BCB6379DBE34263819663C11BEB8BB3.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-11-30T23:06:35+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-01T04:36:38+05:30",
+   "posted_on": "2026-12-01"
+  },
+  "64065": {
+   "prid": "64065",
+   "release_date": "2026-11-30",
+   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on November 30, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64065",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR15879E280237023949D9A1CC2E10C23490D0.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-11-30T23:06:35+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-01T04:36:40+05:30",
+   "posted_on": "2026-12-01"
+  },
+  "64068": {
+   "prid": "64068",
+   "release_date": "2026-11-30",
+   "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on November 30, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64068",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR15908868304576624685AFADA3568B1BFE84.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-11-30T23:06:35+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-01T04:36:43+05:30",
+   "posted_on": "2026-12-01"
+  },
+  "64074": {
+   "prid": "64074",
+   "release_date": "2026-11-30",
+   "title": "Sectoral Deployment of Bank Credit – October 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64074",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR159452C25AE429804F2B806FAAF170FE655C.PDF",
+   "item_id": "sectoral_credit",
+   "first_seen": "2026-11-30T23:06:35+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-01T04:36:46+05:30",
+   "posted_on": "2026-12-01"
+  },
+  "64083": {
+   "prid": "64083",
+   "release_date": "2026-11-30",
+   "title": "Auction of Government of India Dated Securities",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64083",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1606D0DCE513ED6642BE8AF673417BFD4F8D.PDF",
+   "item_id": "cg_announcement",
+   "first_seen": "2026-11-30T23:06:35+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-01T04:36:48+05:30",
+   "posted_on": "2026-12-01"
+  },
+  "64086": {
+   "prid": "64086",
+   "release_date": "2026-11-30",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 01, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64086",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16080D8592FE13F24978BB0808A746A39003.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-11-30T23:06:35+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-01T04:36:51+05:30",
+   "posted_on": "2026-12-01"
   }
  },
  "ignored": [
@@ -724,6 +796,24 @@
   "64053",
   "64055",
   "64059",
-  "64062"
+  "64062",
+  "64063",
+  "64066",
+  "64067",
+  "64069",
+  "64070",
+  "64071",
+  "64072",
+  "64073",
+  "64075",
+  "64076",
+  "64077",
+  "64078",
+  "64079",
+  "64080",
+  "64081",
+  "64082",
+  "64084",
+  "64085"
  ]
 }

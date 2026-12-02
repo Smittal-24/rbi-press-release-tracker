@@ -754,7 +754,7 @@
    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1616F3F3C91B6CF44EA4917102FBB2E7FB15.PDF",
    "item_id": "bop",
    "first_seen": "2026-12-02T07:33:42+00:00",
-   "attempts": 1,
+   "attempts": 2,
    "status": "extract_failed",
    "last_error": "ExtractionError: BoP table not found"
   },
@@ -804,6 +804,18 @@
    "first_seen": "2026-12-02T07:33:42+00:00",
    "status": "posted",
    "posted_at": "2026-12-02T13:04:01+05:30",
+   "posted_on": "2026-12-02"
+  },
+  "64103": {
+   "prid": "64103",
+   "release_date": "2026-12-02",
+   "title": "Treasury Bills: Full Auction Result",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64103",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR162555BEC62053AB411F8C3032C7C5B0EB7B.PDF",
+   "item_id": "tbill_result",
+   "first_seen": "2026-12-02T09:26:46+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-02T14:56:51+05:30",
    "posted_on": "2026-12-02"
   }
  },
@@ -906,6 +918,7 @@
   "64093",
   "64094",
   "64097",
-  "64101"
+  "64101",
+  "64102"
  ]
 }

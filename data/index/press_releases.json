@@ -721,6 +721,90 @@
    "status": "posted",
    "posted_at": "2026-12-01T04:36:51+05:30",
    "posted_on": "2026-12-01"
+  },
+  "64089": {
+   "prid": "64089",
+   "release_date": "2026-12-01",
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 01, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64089",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1611DF40D2351ED54B87A33FEF651353655A.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-02T07:33:42+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-02T13:03:45+05:30",
+   "posted_on": "2026-12-02"
+  },
+  "64092": {
+   "prid": "64092",
+   "release_date": "2026-12-01",
+   "title": "State Government Securities - Full Auction Result",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64092",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1614F0C7969136F34846BD7C462C4F1C666C.PDF",
+   "item_id": "sg_result",
+   "first_seen": "2026-12-02T07:33:42+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-02T13:03:47+05:30",
+   "posted_on": "2026-12-02"
+  },
+  "64095": {
+   "prid": "64095",
+   "release_date": "2026-12-01",
+   "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1616F3F3C91B6CF44EA4917102FBB2E7FB15.PDF",
+   "item_id": "bop",
+   "first_seen": "2026-12-02T07:33:42+00:00",
+   "attempts": 1,
+   "status": "extract_failed",
+   "last_error": "ExtractionError: BoP table not found"
+  },
+  "64096": {
+   "prid": "64096",
+   "release_date": "2026-12-01",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16187D197E92B68B4251A1041F190C2F2FF0.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-02T07:33:42+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-02T13:03:53+05:30",
+   "posted_on": "2026-12-02"
+  },
+  "64098": {
+   "prid": "64098",
+   "release_date": "2026-12-02",
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64098",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16207FD52F6C94434E73AEE2D3D7F84E0CCF.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-02T07:33:42+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-02T13:03:55+05:30",
+   "posted_on": "2026-12-02"
+  },
+  "64099": {
+   "prid": "64099",
+   "release_date": "2026-12-02",
+   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64099",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1621314EB7448D51471D96A1BB90965DBAFE.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-02T07:33:42+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-02T13:03:58+05:30",
+   "posted_on": "2026-12-02"
+  },
+  "64100": {
+   "prid": "64100",
+   "release_date": "2026-12-02",
+   "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64100",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1622E8A9269E1482429F952C5FD991A55E19.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-02T07:33:42+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-02T13:04:01+05:30",
+   "posted_on": "2026-12-02"
   }
  },
  "ignored": [
@@ -814,6 +898,14 @@
   "64081",
   "64082",
   "64084",
-  "64085"
+  "64085",
+  "64087",
+  "64088",
+  "64090",
+  "64091",
+  "64093",
+  "64094",
+  "64097",
+  "64101"
  ]
 }

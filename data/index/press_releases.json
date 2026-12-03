@@ -754,7 +754,7 @@
    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1616F3F3C91B6CF44EA4917102FBB2E7FB15.PDF",
    "item_id": "bop",
    "first_seen": "2026-12-02T07:33:42+00:00",
-   "attempts": 2,
+   "attempts": 3,
    "status": "extract_failed",
    "last_error": "ExtractionError: BoP table not found"
   },
@@ -817,6 +817,30 @@
    "status": "posted",
    "posted_at": "2026-12-02T14:56:51+05:30",
    "posted_on": "2026-12-02"
+  },
+  "64106": {
+   "prid": "64106",
+   "release_date": "2026-12-02",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64106",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1628D66961429D0648B1998B339F869297D9.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-03T12:17:07+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-03T17:47:14+05:30",
+   "posted_on": "2026-12-03"
+  },
+  "64109": {
+   "prid": "64109",
+   "release_date": "2026-12-03",
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 03, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64109",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163120297EE90ED841F086423ADCB5911BFD.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-03T12:17:07+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-03T17:47:16+05:30",
+   "posted_on": "2026-12-03"
   }
  },
  "ignored": [
@@ -919,6 +943,12 @@
   "64094",
   "64097",
   "64101",
-  "64102"
+  "64102",
+  "64104",
+  "64105",
+  "64107",
+  "64108",
+  "64110",
+  "64111"
  ]
 }

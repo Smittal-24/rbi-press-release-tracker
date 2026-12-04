@@ -1,0 +1,166 @@
+{
+ "prid": "64131",
+ "release": {
+  "item_id": "sg_announcement",
+  "release_date": "2026-12-04",
+  "reference": "Press Release: 2026-2027/1653",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64131",
+  "fields": {
+   "total_notified_amount": 31960.0,
+   "detail": [
+    {
+     "state": "Assam",
+     "amount": 1000.0,
+     "tenor": "Re-issue of 8.10% Assam SGS 2037, issued on October 14, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Bihar",
+     "amount": 2000.0,
+     "tenor": "Re-issue of 8.10% Bihar SGS 2044, issued on November 11, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Bihar",
+     "amount": 2000.0,
+     "tenor": "Re-issue of 7.76% Bihar SGS 2051, issued on September 02, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Chhattisgarh",
+     "amount": 1000.0,
+     "tenor": "Re-issue of 7.68% Chhattisgarh SGS 2036, issued on April 29, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Chhattisgarh",
+     "amount": 800.0,
+     "tenor": "Re-issue of 7.64% Chhattisgarh SGS 2042, issued on July 08, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Haryana",
+     "amount": 500.0,
+     "tenor": "Re-issue of 7.61% Haryana SGS 2030, issued on November 11, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Haryana",
+     "amount": 1000.0,
+     "tenor": "15",
+     "type": "Yield"
+    },
+    {
+     "state": "Haryana",
+     "amount": 1500.0,
+     "tenor": "21",
+     "type": "Yield"
+    },
+    {
+     "state": "Jammu and Kashmir",
+     "amount": 1000.0,
+     "tenor": "25",
+     "type": "Yield"
+    },
+    {
+     "state": "Karnataka",
+     "amount": 2000.0,
+     "tenor": "11",
+     "type": "Yield"
+    },
+    {
+     "state": "Keralam",
+     "amount": 1000.0,
+     "tenor": "Re-issue of 7.92% Kerala SGS 2032, issued on October 14, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Mizoram",
+     "amount": 120.0,
+     "tenor": "15",
+     "type": "Yield"
+    },
+    {
+     "state": "Nagaland",
+     "amount": 640.0,
+     "tenor": "20",
+     "type": "Yield"
+    },
+    {
+     "state": "Odisha",
+     "amount": 200.0,
+     "tenor": "Re-issue of 7.16% Odisha SGS 2032, issued on August 19, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Odisha",
+     "amount": 500.0,
+     "tenor": "Re-issue of 7.70% Odisha SGS 2044, issued on July 22, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Tamil Nadu",
+     "amount": 2500.0,
+     "tenor": "Re-issue of 7.93% Tamil Nadu SGS 2036, issued on November 25, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Tamil Nadu",
+     "amount": 2500.0,
+     "tenor": "Re-issue of 8.00% Tamil Nadu SGS 2038, issued on November 25, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Tamil Nadu",
+     "amount": 2500.0,
+     "tenor": "Re-issue of 8.07% Tamil Nadu SGS 2042, issued on November 25, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Tamil Nadu",
+     "amount": 3000.0,
+     "tenor": "Re-issue of 8.21% Tamil Nadu SGS 2051, issued on October 14, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "amount": 2500.0,
+     "tenor": "12",
+     "type": "Yield"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "amount": 2000.0,
+     "tenor": "Re-issue of 8.09% Uttar Pradesh SGS 2046, issued on November 11, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Uttarakhand",
+     "amount": 600.0,
+     "tenor": "Re-issue of 7.64% Uttarakhand SGS 2038, issued on August 05, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Uttarakhand",
+     "amount": 600.0,
+     "tenor": "Re-issue of 7.87% Uttarakhand SGS 2044, issued on May 27, 2026",
+     "type": "Price"
+    },
+    {
+     "state": "Uttarakhand",
+     "amount": 500.0,
+     "tenor": "Re-issue of 8.15% Uttarakhand SGS 2052, issued on October 14, 2026",
+     "type": "Price"
+    }
+   ]
+  },
+  "rows": [
+   {
+    "key": "ALL",
+    "security": "All State Government securities",
+    "notified_amount": 31960.0
+   }
+  ],
+  "prior_year": {}
+ }
+}

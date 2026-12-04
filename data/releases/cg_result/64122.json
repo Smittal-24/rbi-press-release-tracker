@@ -1,0 +1,59 @@
+{
+ "prid": "64122",
+ "release": {
+  "item_id": "cg_result",
+  "release_date": "2026-12-04",
+  "reference": "Press Release: 2026-2027/1644",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64122",
+  "fields": {},
+  "rows": [
+   {
+    "key": "15Y",
+    "security": "7.06% GS 2041",
+    "bucket_approx": false,
+    "notified_amount": 23000.0,
+    "bids_received_number": 360.0,
+    "bids_received_amount": 57363.0,
+    "accepted_number": 119.0,
+    "accepted_amount": 22963.795,
+    "noncomp_received_amount": 36.205,
+    "noncomp_accepted_amount": 36.205,
+    "total_allotment_amount": 23000.0,
+    "cutoff_price": 95.78,
+    "cutoff_yield": 7.5394,
+    "wtd_avg_price": 95.81,
+    "wtd_avg_yield": 7.5359,
+    "devolvement_amount": 0.0,
+    "bid_cover": 2.49,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   },
+   {
+    "key": "49Y",
+    "security": "7.43% GS 2076",
+    "bucket_approx": false,
+    "notified_amount": 13000.0,
+    "bids_received_number": 230.0,
+    "bids_received_amount": 31297.5,
+    "accepted_number": 70.0,
+    "accepted_amount": 12969.575,
+    "noncomp_received_amount": 30.425,
+    "noncomp_accepted_amount": 30.425,
+    "total_allotment_amount": 13000.0,
+    "cutoff_price": 94.16,
+    "cutoff_yield": 7.9009,
+    "wtd_avg_price": 94.28,
+    "wtd_avg_yield": 7.8906,
+    "devolvement_amount": 0.0,
+    "bid_cover": 2.41,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   }
+  ],
+  "prior_year": {}
+ }
+}

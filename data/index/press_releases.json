@@ -925,6 +925,90 @@
    "status": "posted",
    "posted_at": "2026-12-05T00:12:28+05:30",
    "posted_on": "2026-12-05"
+  },
+  "64134": {
+   "prid": "64134",
+   "release_date": "2026-12-07",
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 07, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64134",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1656DCE2D2A62786467DBD7888FB965CB5C4.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-08T21:44:19+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-09T03:14:22+05:30",
+   "posted_on": "2026-12-09"
+  },
+  "64137": {
+   "prid": "64137",
+   "release_date": "2026-12-07",
+   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64137",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16598D207DC77D18421FAFFD1BF78B146B9F.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-08T21:44:19+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-09T03:14:24+05:30",
+   "posted_on": "2026-12-09"
+  },
+  "64138": {
+   "prid": "64138",
+   "release_date": "2026-12-07",
+   "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 07, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64138",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1660366E9D090B144688A3C1491D099E9EEA.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-08T21:44:19+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-09T03:14:27+05:30",
+   "posted_on": "2026-12-09"
+  },
+  "64141": {
+   "prid": "64141",
+   "release_date": "2026-12-07",
+   "title": "Auction of Government of India Dated Security",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64141",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16622751171C4AB5400396DE4D4873941260.PDF",
+   "item_id": "cg_announcement",
+   "first_seen": "2026-12-08T21:44:19+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-09T03:14:29+05:30",
+   "posted_on": "2026-12-09"
+  },
+  "64145": {
+   "prid": "64145",
+   "release_date": "2026-12-07",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64145",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1667EECEB2C0DF1C47A8835EFC320DF63EF0.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-08T21:44:19+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-09T03:14:31+05:30",
+   "posted_on": "2026-12-09"
+  },
+  "64147": {
+   "prid": "64147",
+   "release_date": "2026-12-08",
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 08, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64147",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1669654524D8F68140D1B2E4E056C384B928.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-08T21:44:19+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-09T03:14:33+05:30",
+   "posted_on": "2026-12-09"
+  },
+  "64151": {
+   "prid": "64151",
+   "release_date": "2026-12-08",
+   "title": "State Government Securities - Full Auction Result",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64151",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1673F894C1D26A38463482E69F2B2975FA61.PDF",
+   "item_id": "sg_result",
+   "first_seen": "2026-12-08T21:44:19+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-09T03:14:36+05:30",
+   "posted_on": "2026-12-09"
   }
  },
  "ignored": [
@@ -1047,6 +1131,18 @@
   "64127",
   "64128",
   "64130",
-  "64132"
+  "64132",
+  "64133",
+  "64135",
+  "64136",
+  "64139",
+  "64140",
+  "64142",
+  "64143",
+  "64144",
+  "64146",
+  "64148",
+  "64149",
+  "64150"
  ]
 }

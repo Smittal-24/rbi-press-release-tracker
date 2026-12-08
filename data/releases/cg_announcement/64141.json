@@ -1,0 +1,24 @@
+{
+ "prid": "64141",
+ "release": {
+  "item_id": "cg_announcement",
+  "release_date": "2026-12-07",
+  "reference": "Press Release: 2026-2027/1666",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64141",
+  "fields": {
+   "auction_date": "2026-12-11",
+   "settlement_date": "2026-12-14",
+   "total_notified_amount": 34000.0
+  },
+  "rows": [
+   {
+    "key": "10Y",
+    "security": "New GS 2036",
+    "maturity_date": "2036-12-14",
+    "notified_amount": 34000.0,
+    "bucket_approx": false
+   }
+  ],
+  "prior_year": {}
+ }
+}

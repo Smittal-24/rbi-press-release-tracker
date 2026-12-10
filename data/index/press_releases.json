@@ -1009,6 +1009,18 @@
    "status": "posted",
    "posted_at": "2026-12-09T03:14:36+05:30",
    "posted_on": "2026-12-09"
+  },
+  "64156": {
+   "prid": "64156",
+   "release_date": "2026-12-09",
+   "title": "Treasury Bills: Full Auction Result",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64156",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16786AFAFBBBCBC34FA2A3CA1121E9F34103.PDF",
+   "item_id": "tbill_result",
+   "first_seen": "2026-12-10T00:35:19+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-10T06:05:22+05:30",
+   "posted_on": "2026-12-10"
   }
  },
  "ignored": [
@@ -1143,6 +1155,16 @@
   "64146",
   "64148",
   "64149",
-  "64150"
+  "64150",
+  "64152",
+  "64153",
+  "64154",
+  "64155",
+  "64157",
+  "64158",
+  "64159",
+  "64160",
+  "64161",
+  "64162"
  ]
 }

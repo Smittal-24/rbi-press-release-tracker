@@ -1,0 +1,79 @@
+{
+ "prid": "64156",
+ "release": {
+  "item_id": "tbill_result",
+  "release_date": "2026-12-09",
+  "reference": "Press Release: 2026-2027/1678",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64156",
+  "fields": {},
+  "rows": [
+   {
+    "key": "91D",
+    "security": "91-Day",
+    "notified_amount": 8000.0,
+    "bids_received_number": 184.0,
+    "bids_received_amount": 56216.5,
+    "accepted_number": 26.0,
+    "accepted_amount": 7600.0,
+    "noncomp_received_amount": 15432.684,
+    "noncomp_accepted_amount": 15400.0,
+    "total_allotment_amount": 23000.0,
+    "cutoff_price": 98.4911,
+    "cutoff_yield": 6.1449,
+    "wtd_avg_price": 98.493,
+    "wtd_avg_yield": 6.137,
+    "devolvement_amount": null,
+    "bid_cover": 7.03,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   },
+   {
+    "key": "182D",
+    "security": "182-Day",
+    "notified_amount": 8000.0,
+    "bids_received_number": 80.0,
+    "bids_received_amount": 22847.0,
+    "accepted_number": 30.0,
+    "accepted_amount": 7600.0,
+    "noncomp_received_amount": 2417.106,
+    "noncomp_accepted_amount": 2400.0,
+    "total_allotment_amount": 10000.0,
+    "cutoff_price": 96.7912,
+    "cutoff_yield": 6.6486,
+    "wtd_avg_price": 96.7937,
+    "wtd_avg_yield": 6.6432,
+    "devolvement_amount": null,
+    "bid_cover": 2.86,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   },
+   {
+    "key": "364D",
+    "security": "364-Day",
+    "notified_amount": 7000.0,
+    "bids_received_number": 151.0,
+    "bids_received_amount": 21653.0,
+    "accepted_number": 57.0,
+    "accepted_amount": 6650.0,
+    "noncomp_received_amount": 1972.763,
+    "noncomp_accepted_amount": 1950.0,
+    "total_allotment_amount": 8600.0,
+    "cutoff_price": 93.695,
+    "cutoff_yield": 6.7478,
+    "wtd_avg_price": 93.6997,
+    "wtd_avg_yield": 6.7424,
+    "devolvement_amount": null,
+    "bid_cover": 3.09,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   }
+  ],
+  "prior_year": {}
+ }
+}

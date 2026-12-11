@@ -1021,6 +1021,18 @@
    "status": "posted",
    "posted_at": "2026-12-10T06:05:22+05:30",
    "posted_on": "2026-12-10"
+  },
+  "64172": {
+   "prid": "64172",
+   "release_date": "2026-12-10",
+   "title": "Developments in India’s Balance of Payments for the Month of October 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR169417A03A1A2EC44B899744C420536A7E39.PDF",
+   "item_id": "bop",
+   "first_seen": "2026-12-11T03:01:09+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-11T08:31:12+05:30",
+   "posted_on": "2026-12-11"
   }
  },
  "ignored": [
@@ -1165,6 +1177,17 @@
   "64159",
   "64160",
   "64161",
-  "64162"
+  "64162",
+  "64163",
+  "64164",
+  "64165",
+  "64166",
+  "64167",
+  "64168",
+  "64169",
+  "64170",
+  "64171",
+  "64173",
+  "64174"
  ]
 }

@@ -1033,6 +1033,66 @@
    "status": "posted",
    "posted_at": "2026-12-11T08:31:12+05:30",
    "posted_on": "2026-12-11"
+  },
+  "64179": {
+   "prid": "64179",
+   "release_date": "2026-12-11",
+   "title": "Government Stock - Full Auction Results",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64179",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1701005D5BB83F4242428EC143AEEF3953C0.PDF",
+   "item_id": "cg_result",
+   "first_seen": "2026-12-12T03:01:02+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-12T08:31:05+05:30",
+   "posted_on": "2026-12-12"
+  },
+  "64180": {
+   "prid": "64180",
+   "release_date": "2026-12-11",
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1702WSSCC63F45FEE83431B9A2DA750E9460F28.PDF",
+   "item_id": "wss",
+   "first_seen": "2026-12-12T03:01:02+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-12T08:31:09+05:30",
+   "posted_on": "2026-12-12"
+  },
+  "64182": {
+   "prid": "64182",
+   "release_date": "2026-12-11",
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR170399E68D0C4AD3402E978A5797C12966E2.PDF",
+   "item_id": "tbill_announcement",
+   "first_seen": "2026-12-12T03:01:02+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-12T08:31:11+05:30",
+   "posted_on": "2026-12-12"
+  },
+  "64188": {
+   "prid": "64188",
+   "release_date": "2026-12-11",
+   "title": "Auction of State Government Securities",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1710F8190CADB29C45A4A831528CC1BA20F5.PDF",
+   "item_id": "sg_announcement",
+   "first_seen": "2026-12-12T03:01:02+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-12T08:31:15+05:30",
+   "posted_on": "2026-12-12"
+  },
+  "64189": {
+   "prid": "64189",
+   "release_date": "2026-12-11",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17110B65EFD6A2244C0586C64AE45B9B7EFF.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-12T03:01:02+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-12T08:31:18+05:30",
+   "posted_on": "2026-12-12"
   }
  },
  "ignored": [
@@ -1190,6 +1250,14 @@
   "64173",
   "64174",
   "64175",
-  "64176"
+  "64176",
+  "64177",
+  "64178",
+  "64181",
+  "64183",
+  "64184",
+  "64185",
+  "64186",
+  "64187"
  ]
 }

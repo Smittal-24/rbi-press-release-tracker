@@ -1,0 +1,36 @@
+{
+ "prid": "64179",
+ "release": {
+  "item_id": "cg_result",
+  "release_date": "2026-12-11",
+  "reference": "Press Release: 2026-2027/1701",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64179",
+  "fields": {},
+  "rows": [
+   {
+    "key": "10Y",
+    "security": "New GS 2036",
+    "bucket_approx": false,
+    "notified_amount": 34000.0,
+    "bids_received_number": 414.0,
+    "bids_received_amount": 107060.0,
+    "accepted_number": 201.0,
+    "accepted_amount": 33938.268,
+    "noncomp_received_amount": 61.732,
+    "noncomp_accepted_amount": 61.732,
+    "total_allotment_amount": 34000.0,
+    "cutoff_price": 100.0,
+    "cutoff_yield": 7.21,
+    "wtd_avg_price": 100.03,
+    "wtd_avg_yield": 7.2059,
+    "devolvement_amount": 0.0,
+    "bid_cover": 3.15,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   }
+  ],
+  "prior_year": {}
+ }
+}

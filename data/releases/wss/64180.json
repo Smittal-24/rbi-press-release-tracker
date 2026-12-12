@@ -1,0 +1,33 @@
+{
+ "prid": "64180",
+ "release": {
+  "item_id": "wss",
+  "release_date": "2026-12-11",
+  "reference": "Press Release: 2026-2027/1702",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+  "fields": {
+   "rbi_loans_to_state_govts": 34444.0,
+   "forex_reserves_total_inr_cr": 6495648.0,
+   "forex_reserves_total_usd_mn": 698588.0,
+   "forex_fca_usd_mn": 579590.0,
+   "forex_gold_usd_mn": 95934.0,
+   "forex_sdrs_usd_mn": 18348.0,
+   "forex_imf_position_usd_mn": 4716.0,
+   "forex_as_on": "2026-12-04",
+   "aggregate_deposits": 28335254.0,
+   "aggregate_deposits_yoy_pct": 16.8,
+   "demand_deposits": 3491913.0,
+   "time_deposits": 24843341.0,
+   "bank_credit": 23488536.0,
+   "bank_credit_yoy_pct": 20.3,
+   "non_food_credit": 23350630.0,
+   "scb_as_on": "2026-11-30",
+   "m3": 33924024.0,
+   "m3_yoy_pct": 16.4,
+   "currency_with_public": 4335780.0,
+   "currency_with_public_yoy_pct": 14.9
+  },
+  "rows": [],
+  "prior_year": {}
+ }
+}

@@ -1093,6 +1093,30 @@
    "status": "posted",
    "posted_at": "2026-12-12T08:31:18+05:30",
    "posted_on": "2026-12-12"
+  },
+  "64191": {
+   "prid": "64191",
+   "release_date": "2026-12-14",
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 14, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64191",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17132BCB139434C54C51BBA713DFAD8632F9.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-15T07:19:02+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-15T12:49:05+05:30",
+   "posted_on": "2026-12-15"
+  },
+  "64194": {
+   "prid": "64194",
+   "release_date": "2026-12-14",
+   "title": "Auction of Government of India Dated Securities",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1716ABCA861260554183990F5B683E09B730.PDF",
+   "item_id": "cg_announcement",
+   "first_seen": "2026-12-15T07:19:02+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-15T12:49:07+05:30",
+   "posted_on": "2026-12-15"
   }
  },
  "ignored": [
@@ -1258,6 +1282,11 @@
   "64184",
   "64185",
   "64186",
-  "64187"
+  "64187",
+  "64190",
+  "64192",
+  "64193",
+  "64195",
+  "64196"
  ]
 }

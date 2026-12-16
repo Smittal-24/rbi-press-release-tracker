@@ -1141,6 +1141,18 @@
    "status": "posted",
    "posted_at": "2026-12-16T10:09:21+05:30",
    "posted_on": "2026-12-16"
+  },
+  "64203": {
+   "prid": "64203",
+   "release_date": "2026-12-16",
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64203",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR172552058CBD9EAA4B1291BA9AD783AECD30.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-16T05:14:02+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-16T10:44:04+05:30",
+   "posted_on": "2026-12-16"
   }
  },
  "ignored": [

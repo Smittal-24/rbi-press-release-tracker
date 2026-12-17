@@ -1,0 +1,21 @@
+{
+ "prid": "64208",
+ "release": {
+  "item_id": "vrr_announcement",
+  "release_date": "2026-12-17",
+  "reference": "Press Release: 2026-2027/1730",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64208",
+  "fields": {
+   "operation_date": "2026-12-17"
+  },
+  "rows": [
+   {
+    "key": "14D",
+    "notified_amount": 75000.0,
+    "window": "10:30 AM to 11:00 AM",
+    "reversal_date": "2026-12-31"
+   }
+  ],
+  "prior_year": {}
+ }
+}

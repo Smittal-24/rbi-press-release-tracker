@@ -1165,6 +1165,30 @@
    "status": "posted",
    "posted_at": "2026-12-17T01:16:34+05:30",
    "posted_on": "2026-12-17"
+  },
+  "64208": {
+   "prid": "64208",
+   "release_date": "2026-12-17",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64208",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17309E5A3C37D02F4063BF0A236956804083.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-17T16:16:33+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-17T21:46:36+05:30",
+   "posted_on": "2026-12-17"
+  },
+  "64209": {
+   "prid": "64209",
+   "release_date": "2026-12-17",
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64209",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1731AA3E78F159794C04ABA3140FDF9798C0.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-17T16:16:33+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-17T21:46:38+05:30",
+   "posted_on": "2026-12-17"
   }
  },
  "ignored": [
@@ -1341,6 +1365,12 @@
   "64201",
   "64202",
   "64204",
-  "64206"
+  "64206",
+  "64207",
+  "64210",
+  "64211",
+  "64212",
+  "64213",
+  "64214"
  ]
 }

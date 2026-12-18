@@ -1,0 +1,62 @@
+{
+ "prid": "64220",
+ "release": {
+  "item_id": "mpc_minutes",
+  "release_date": "2026-12-18",
+  "reference": "Press Release: 2026-2027/1743",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+  "fields": {
+   "decision": "hike",
+   "repo_rate": 6.0,
+   "repo_change_bps": 50,
+   "stance": "stance of calibrated tightening",
+   "inflation_projection": 5.3,
+   "inflation_projection_period": "2026-27",
+   "growth_projection": 7.5,
+   "growth_projection_period": "2026-27",
+   "unanimous": false,
+   "needs_review": [
+    "Dr. Nagesh Kumar voted 'No': direction and size of the dissent need reading from the statement"
+   ]
+  },
+  "rows": [
+   {
+    "key": "Dr. Nagesh Kumar",
+    "vote": "dissent",
+    "vote_bps": null,
+    "rationale": "The Indian economy continued to demonstrate resilience to the global geopolitical and trade policy headwinds with a robust 7.9% real GDP growth in Q2FY2027 (y-on-y) on top of 7.8% growth logged in Q1FY2027, as per the Q2 estimates released by MoSPI. What is important to note is the fact that the GDP growth acceleration is underpinned by robust manufacturing growth of 9.3% in Q2 over 9.2% in Q1 and construction growth"
+   },
+   {
+    "key": "Shri Saugata Bhattacharya",
+    "vote": "hike",
+    "vote_bps": 50,
+    "rationale": "Since the October ’26 review, economic activity has continued to be resilient. On the other hand, concerns regarding inflation becoming more generalised, with strong second-round effects, have increased. The October ’26 CPI inflation rose to 6.1%. Although growth in the total flow of domestic resources to the commercial sector has been more moderate than bank lending, bank and NBFC credit growth to the retail and MSM"
+   },
+   {
+    "key": "Prof. Ram Singh",
+    "vote": "hike",
+    "vote_bps": 50,
+    "rationale": "Since our October meeting, global financial conditions have tightened further amidst hawkish commentary from major central banks and elevated sovereign yields, even though crude oil and commodity prices have shown signs of moderation. 34. Domestic growth-inflation dynamics have shifted further toward stronger momentum and higher inflation. GDP growth has turned out higher, with Q2:2026-27 real GDP expanding by 7.9 pe"
+   },
+   {
+    "key": "Shri Indranil Bhattacharyya",
+    "vote": "hike",
+    "vote_bps": 50,
+    "rationale": "Despite intermittent flare-ups in the West Asia conflict, India’s external environment has distinctly improved since the October policy amidst broad softening of global crude prices and with the return of capital flows in November. The domestic economy continues to remain buoyant with Q2:2026-27 growth at 7.9 per cent surpassing all expectations. With high frequency indicators for Q3 so far remaining robust, the like"
+   },
+   {
+    "key": "Dr. Poonam Gupta",
+    "vote": "hike",
+    "vote_bps": 50,
+    "rationale": "Even as global uncertainty seems to have abated a bit, and the domestic economy has exhibited remarkable resilience since the last policy, inflation has accelerated further. Besides, as per projections, inflation has not yet peaked. Due to increase in food inflation (partly due to base effects), including non-perishables, and continuing generalisation, inflation is likely to increase further and will likely start to"
+   },
+   {
+    "key": "Shri Sanjay Malhotra",
+    "vote": "hike",
+    "vote_bps": 50,
+    "rationale": "Even as the global backdrop has somewhat improved for India, the shift in the balance between growth and inflation points to the need for not only continuing the policy tightening initiated in the last policy meeting but also for a sharper tightening for the following reasons: At 6.1 per cent in October, CPI inflation has risen faster than we had anticipated. Price pressures have also spread to a wider range of items"
+   }
+  ],
+  "prior_year": {}
+ }
+}

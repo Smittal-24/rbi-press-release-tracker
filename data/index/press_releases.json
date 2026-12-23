@@ -1333,6 +1333,54 @@
    "status": "posted",
    "posted_at": "2026-12-22T22:53:14+05:30",
    "posted_on": "2026-12-22"
+  },
+  "64241": {
+   "prid": "64241",
+   "release_date": "2026-12-23",
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64241",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1763254BDD2CE638483B9AD9640E3B585A9C.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-23T17:00:15+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-23T22:30:18+05:30",
+   "posted_on": "2026-12-23"
+  },
+  "64242": {
+   "prid": "64242",
+   "release_date": "2026-12-23",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64242",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1764F45724F708584615B94BF8D519AFBEA8.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-23T17:00:15+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-23T22:30:21+05:30",
+   "posted_on": "2026-12-23"
+  },
+  "64244": {
+   "prid": "64244",
+   "release_date": "2026-12-23",
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64244",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17661231A85FC6F24FF2A7D9412CB81BD7A5.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-23T17:00:15+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-23T22:30:23+05:30",
+   "posted_on": "2026-12-23"
+  },
+  "64246": {
+   "prid": "64246",
+   "release_date": "2026-12-23",
+   "title": "Treasury Bills: Full Auction Result",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64246",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1768A2EFEB248F744D25844ADA986AA9EAEB.PDF",
+   "item_id": "tbill_result",
+   "first_seen": "2026-12-23T17:00:15+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-23T22:30:26+05:30",
+   "posted_on": "2026-12-23"
   }
  },
  "ignored": [
@@ -1528,6 +1576,9 @@
   "64233",
   "64234",
   "64236",
-  "64237"
+  "64237",
+  "64240",
+  "64243",
+  "64245"
  ]
 }

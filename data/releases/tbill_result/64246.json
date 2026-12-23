@@ -1,0 +1,79 @@
+{
+ "prid": "64246",
+ "release": {
+  "item_id": "tbill_result",
+  "release_date": "2026-12-23",
+  "reference": "Press Release: 2026-2027/1768",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64246",
+  "fields": {},
+  "rows": [
+   {
+    "key": "91D",
+    "security": "91-Day*",
+    "notified_amount": 8000.0,
+    "bids_received_number": 140.0,
+    "bids_received_amount": 53366.55,
+    "accepted_number": 8.0,
+    "accepted_amount": 3225.0,
+    "noncomp_received_amount": 12432.137,
+    "noncomp_accepted_amount": 12400.0,
+    "total_allotment_amount": 15625.0,
+    "cutoff_price": 98.5001,
+    "cutoff_yield": 6.1077,
+    "wtd_avg_price": 98.5019,
+    "wtd_avg_yield": 6.1003,
+    "devolvement_amount": null,
+    "bid_cover": 6.67,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   },
+   {
+    "key": "182D",
+    "security": "182-Day",
+    "notified_amount": 8000.0,
+    "bids_received_number": 120.0,
+    "bids_received_amount": 27247.59,
+    "accepted_number": null,
+    "accepted_amount": null,
+    "noncomp_received_amount": 1224.3,
+    "noncomp_accepted_amount": null,
+    "total_allotment_amount": null,
+    "cutoff_price": null,
+    "cutoff_yield": null,
+    "wtd_avg_price": null,
+    "wtd_avg_yield": null,
+    "devolvement_amount": null,
+    "bid_cover": 3.41,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   },
+   {
+    "key": "364D",
+    "security": "364-Day",
+    "notified_amount": 7000.0,
+    "bids_received_number": 119.0,
+    "bids_received_amount": 22149.0,
+    "accepted_number": null,
+    "accepted_amount": null,
+    "noncomp_received_amount": 1171.728,
+    "noncomp_accepted_amount": null,
+    "total_allotment_amount": null,
+    "cutoff_price": null,
+    "cutoff_yield": null,
+    "wtd_avg_price": null,
+    "wtd_avg_yield": null,
+    "devolvement_amount": null,
+    "bid_cover": 3.16,
+    "derived": [
+     "bid_cover",
+     "total_allotment_amount"
+    ]
+   }
+  ],
+  "prior_year": {}
+ }
+}

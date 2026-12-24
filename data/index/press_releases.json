@@ -1381,6 +1381,42 @@
    "status": "posted",
    "posted_at": "2026-12-23T22:30:26+05:30",
    "posted_on": "2026-12-23"
+  },
+  "64250": {
+   "prid": "64250",
+   "release_date": "2026-12-24",
+   "title": "Government Stock - Full Auction Results",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17726B69A53299E74662AEFA014438626EAE.PDF",
+   "item_id": "cg_result",
+   "first_seen": "2026-12-24T17:00:28+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-24T22:30:30+05:30",
+   "posted_on": "2026-12-24"
+  },
+  "64253": {
+   "prid": "64253",
+   "release_date": "2026-12-24",
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1775D1BAC16DE5E54633AA69625474FD0C74.PDF",
+   "item_id": "tbill_announcement",
+   "first_seen": "2026-12-24T17:00:28+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-24T22:30:33+05:30",
+   "posted_on": "2026-12-24"
+  },
+  "64255": {
+   "prid": "64255",
+   "release_date": "2026-12-24",
+   "title": "Auction of State Government Securities",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1777F134EAE6FF1C40A2A37EC4B1D17BB576.PDF",
+   "item_id": "sg_announcement",
+   "first_seen": "2026-12-24T17:00:28+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-24T22:30:35+05:30",
+   "posted_on": "2026-12-24"
   }
  },
  "ignored": [
@@ -1579,6 +1615,12 @@
   "64237",
   "64240",
   "64243",
-  "64245"
+  "64245",
+  "64247",
+  "64248",
+  "64249",
+  "64251",
+  "64252",
+  "64254"
  ]
 }

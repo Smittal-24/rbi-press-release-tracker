@@ -1417,6 +1417,18 @@
    "status": "posted",
    "posted_at": "2026-12-24T22:30:35+05:30",
    "posted_on": "2026-12-24"
+  },
+  "64256": {
+   "prid": "64256",
+   "release_date": "2026-12-25",
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1778WSS68A708233A454F9391729E02A8919E55.PDF",
+   "item_id": "wss",
+   "first_seen": "2026-12-25T17:02:43+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-25T22:32:46+05:30",
+   "posted_on": "2026-12-25"
   }
  },
  "ignored": [

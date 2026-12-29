@@ -1441,6 +1441,30 @@
    "status": "posted",
    "posted_at": "2026-12-29T02:07:34+05:30",
    "posted_on": "2026-12-29"
+  },
+  "64277": {
+   "prid": "64277",
+   "release_date": "2026-12-29",
+   "title": "State Government Securities - Full Auction Result",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64277",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1799CC6E4D5D9CB843918FCDB357921AFD33.PDF",
+   "item_id": "sg_result",
+   "first_seen": "2026-12-29T17:42:27+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-29T23:12:30+05:30",
+   "posted_on": "2026-12-29"
+  },
+  "64283": {
+   "prid": "64283",
+   "release_date": "2026-12-29",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR18055780B0876C7643DF830352BDF9EAAB06.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-29T17:42:27+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-29T23:12:32+05:30",
+   "posted_on": "2026-12-29"
   }
  },
  "ignored": [
@@ -1659,6 +1683,16 @@
   "64267",
   "64268",
   "64269",
-  "64270"
+  "64270",
+  "64272",
+  "64273",
+  "64274",
+  "64275",
+  "64276",
+  "64278",
+  "64279",
+  "64280",
+  "64281",
+  "64282"
  ]
 }

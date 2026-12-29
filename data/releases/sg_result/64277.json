@@ -1,0 +1,183 @@
+{
+ "prid": "64277",
+ "release": {
+  "item_id": "sg_result",
+  "release_date": "2026-12-29",
+  "reference": "Press Release: 2026-2027/1799",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64277",
+  "fields": {
+   "detail": [
+    {
+     "security": "DELHI SGS 2035",
+     "notified_amount": 500.0,
+     "bids_received_amount": 1568.4,
+     "accepted_amount": 477.304,
+     "cutoff_yield": 7.9801,
+     "wtd_avg_yield": 7.9643,
+     "total_allotment_amount": 500.0
+    },
+    {
+     "security": "DELHI SGS 2041",
+     "notified_amount": 1000.0,
+     "bids_received_amount": 4070.0,
+     "accepted_amount": 961.948,
+     "cutoff_yield": 8.0794,
+     "wtd_avg_yield": 8.0748,
+     "total_allotment_amount": 1000.0
+    },
+    {
+     "security": "GOA SGS 2036*",
+     "notified_amount": 100.0,
+     "bids_received_amount": 210.0,
+     "accepted_amount": null,
+     "cutoff_yield": null,
+     "wtd_avg_yield": null,
+     "total_allotment_amount": 0.0
+    },
+    {
+     "security": "KARNATAKA SGS 2040",
+     "notified_amount": 2000.0,
+     "bids_received_amount": 6890.0,
+     "accepted_amount": 1834.669,
+     "cutoff_yield": 8.06,
+     "wtd_avg_yield": 8.0489,
+     "total_allotment_amount": 2000.0
+    },
+    {
+     "security": "MADHYA PRADESH SGS 2036",
+     "notified_amount": 1000.0,
+     "bids_received_amount": 3270.0,
+     "accepted_amount": 977.762,
+     "cutoff_yield": 7.9893,
+     "wtd_avg_yield": 7.9773,
+     "total_allotment_amount": 1000.0
+    },
+    {
+     "security": "MADHYA PRADESH SGS 2045 #",
+     "notified_amount": 1000.0,
+     "bids_received_amount": 2420.0,
+     "accepted_amount": null,
+     "cutoff_yield": null,
+     "wtd_avg_yield": null,
+     "total_allotment_amount": 0.0
+    },
+    {
+     "security": "MADHYA PRADESH SGS 2056",
+     "notified_amount": 1000.0,
+     "bids_received_amount": 4340.0,
+     "accepted_amount": 996.653,
+     "cutoff_yield": 8.02,
+     "wtd_avg_yield": 8.01,
+     "total_allotment_amount": 1000.0
+    },
+    {
+     "security": "MAHARASHTRA SGS 2031",
+     "notified_amount": 1000.0,
+     "bids_received_amount": 4517.0,
+     "accepted_amount": 998.487,
+     "cutoff_yield": 7.7884,
+     "wtd_avg_yield": 7.7646,
+     "total_allotment_amount": 1000.0
+    },
+    {
+     "security": "MAHARASHTRA SGS 2039",
+     "notified_amount": 2000.0,
+     "bids_received_amount": 6240.0,
+     "accepted_amount": 1979.844,
+     "cutoff_yield": 8.0575,
+     "wtd_avg_yield": 8.0471,
+     "total_allotment_amount": 2000.0
+    },
+    {
+     "security": "MAHARASHTRA SGS 2043",
+     "notified_amount": 2000.0,
+     "bids_received_amount": 4182.0,
+     "accepted_amount": 1900.063,
+     "cutoff_yield": 8.076,
+     "wtd_avg_yield": 8.0682,
+     "total_allotment_amount": 2000.0
+    },
+    {
+     "security": "MAHARASHTRA SGS 2049",
+     "notified_amount": 2200.0,
+     "bids_received_amount": 4300.0,
+     "accepted_amount": 2199.527,
+     "cutoff_yield": 8.0742,
+     "wtd_avg_yield": 8.0662,
+     "total_allotment_amount": 2200.0
+    },
+    {
+     "security": "PUNJAB SGS 2031 @",
+     "notified_amount": 500.0,
+     "bids_received_amount": 1500.0,
+     "accepted_amount": 998.909,
+     "cutoff_yield": 7.9998,
+     "wtd_avg_yield": 7.9789,
+     "total_allotment_amount": 1000.0
+    },
+    {
+     "security": "PUNJAB SGS 2041",
+     "notified_amount": 1500.0,
+     "bids_received_amount": 3460.0,
+     "accepted_amount": 1428.803,
+     "cutoff_yield": 8.12,
+     "wtd_avg_yield": 8.0979,
+     "total_allotment_amount": 1500.0
+    },
+    {
+     "security": "RAJASTHAN SGS 2037",
+     "notified_amount": 1000.0,
+     "bids_received_amount": 2845.0,
+     "accepted_amount": 963.972,
+     "cutoff_yield": 8.0502,
+     "wtd_avg_yield": 8.0334,
+     "total_allotment_amount": 1000.0
+    },
+    {
+     "security": "WEST BENGAL SGS 2035 $",
+     "notified_amount": 2000.0,
+     "bids_received_amount": 2495.0,
+     "accepted_amount": 1830.0,
+     "cutoff_yield": 8.12,
+     "wtd_avg_yield": 8.0761,
+     "total_allotment_amount": 1918.154
+    },
+    {
+     "security": "WEST BENGAL SGS 2041",
+     "notified_amount": 3000.0,
+     "bids_received_amount": 5206.0,
+     "accepted_amount": 2925.158,
+     "cutoff_yield": 8.156,
+     "wtd_avg_yield": 8.1228,
+     "total_allotment_amount": 3000.0
+    },
+    {
+     "security": "WEST BENGAL SGS 2047",
+     "notified_amount": 3000.0,
+     "bids_received_amount": 4730.0,
+     "accepted_amount": 2969.714,
+     "cutoff_yield": 8.11,
+     "wtd_avg_yield": 8.0822,
+     "total_allotment_amount": 3000.0
+    }
+   ]
+  },
+  "rows": [
+   {
+    "key": "ALL",
+    "security": "All State Government securities",
+    "notified_amount": 24800.0,
+    "bids_received_amount": 62243.4,
+    "accepted_amount": 23442.81,
+    "total_allotment_amount": 24118.154,
+    "cutoff_yield": 8.0691,
+    "bid_cover": 2.51,
+    "derived": [
+     "cutoff_yield",
+     "bid_cover"
+    ]
+   }
+  ],
+  "prior_year": {}
+ }
+}

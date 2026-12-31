@@ -1,0 +1,25 @@
+{
+ "prid": "64293",
+ "release": {
+  "item_id": "vrr_result",
+  "release_date": "2026-12-31",
+  "reference": "Press Release: 2026-2027/1815",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64293",
+  "fields": {},
+  "rows": [
+   {
+    "key": "1D",
+    "notified_amount": 50000.0,
+    "bids_received_amount": 42060.0,
+    "accepted_amount": 42060.0,
+    "cutoff_rate": 6.02,
+    "wtd_avg_rate": 6.11,
+    "bid_cover": 0.84,
+    "derived": [
+     "bid_cover"
+    ]
+   }
+  ],
+  "prior_year": {}
+ }
+}

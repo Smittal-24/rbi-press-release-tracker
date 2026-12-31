@@ -1489,6 +1489,42 @@
    "status": "posted",
    "posted_at": "2026-12-30T22:57:29+05:30",
    "posted_on": "2026-12-30"
+  },
+  "64290": {
+   "prid": "64290",
+   "release_date": "2026-12-31",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64290",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR18120EF009D68623459DB6F441C237E9E782.PDF",
+   "item_id": "vrr_announcement",
+   "first_seen": "2026-12-31T17:41:37+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-31T23:11:40+05:30",
+   "posted_on": "2026-12-31"
+  },
+  "64293": {
+   "prid": "64293",
+   "release_date": "2026-12-31",
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64293",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR18152E7EC9E80FF04DE8881D339904BE91C6.PDF",
+   "item_id": "vrr_result",
+   "first_seen": "2026-12-31T17:41:37+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-31T23:11:43+05:30",
+   "posted_on": "2026-12-31"
+  },
+  "64297": {
+   "prid": "64297",
+   "release_date": "2026-12-31",
+   "title": "Sectoral Deployment of Bank Credit – November 2026",
+   "detail_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64297",
+   "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR182039E1BF0E04764C4D97905998FC9ADE16.PDF",
+   "item_id": "sectoral_credit",
+   "first_seen": "2026-12-31T17:41:37+00:00",
+   "status": "posted",
+   "posted_at": "2026-12-31T23:11:46+05:30",
+   "posted_on": "2026-12-31"
   }
  },
  "ignored": [
@@ -1720,6 +1756,20 @@
   "64282",
   "64284",
   "64286",
-  "64288"
+  "64288",
+  "64289",
+  "64291",
+  "64292",
+  "64294",
+  "64295",
+  "64296",
+  "64298",
+  "64299",
+  "64300",
+  "64301",
+  "64302",
+  "64303",
+  "64304",
+  "64305"
  ]
 }

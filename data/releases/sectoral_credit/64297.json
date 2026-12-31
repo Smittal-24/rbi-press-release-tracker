@@ -1,0 +1,41 @@
+{
+ "prid": "64297",
+ "release": {
+  "item_id": "sectoral_credit",
+  "release_date": "2026-12-31",
+  "reference": "Press Release: 2026-2027/1820",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64297",
+  "fields": {
+   "month": "November 2026",
+   "statements_file_url": "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC31122026EN.xlsx"
+  },
+  "rows": [
+   {
+    "key": "Non-food credit",
+    "yoy_growth_pct": 20.1,
+    "prior_year_yoy_growth_pct": 11.4
+   },
+   {
+    "key": "Agriculture",
+    "yoy_growth_pct": 18.0,
+    "prior_year_yoy_growth_pct": 8.7
+   },
+   {
+    "key": "Industry",
+    "yoy_growth_pct": 19.9,
+    "prior_year_yoy_growth_pct": 9.4
+   },
+   {
+    "key": "Services",
+    "yoy_growth_pct": 25.1,
+    "prior_year_yoy_growth_pct": 12.1
+   },
+   {
+    "key": "Personal loans",
+    "yoy_growth_pct": 15.9,
+    "prior_year_yoy_growth_pct": 12.6
+   }
+  ],
+  "prior_year": {}
+ }
+}
